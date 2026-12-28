@@ -7,7 +7,7 @@ Everything runs over one outbound connection: no port forwarding, no VPN, no sta
 | Platform | Library | RAM |
 |---|---|---|
 | ESP32 (ESP-IDF, Arduino, PlatformIO) | [pinscope-esp](https://github.com/pinscope-dev/pinscope-esp) | 9.4 KB |
-| Zephyr (nRF, STM32, W55RP20 and more) | [pinscope-zephyr](https://github.com/pinscope-dev/pinscope-zephyr) | 8.6 KB |
+| Zephyr (nRF, STM32, W55RP20 and more) | [pinscope-zephyr](https://github.com/pinscope-dev/pinscope-zephyr) | 9.3 KB |
 | Raspberry Pi Pico 2 W | [pinscope-pico](https://github.com/pinscope-dev/pinscope-pico) | ~9 KB |
 | ESP8266 | [pinscope-esp8266](https://github.com/pinscope-dev/pinscope-esp8266) | ~7 KB |
 | Linux | [pinscope.dev/linux](https://pinscope.dev/linux) | one binary |
